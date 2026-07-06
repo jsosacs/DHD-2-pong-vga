@@ -1,0 +1,14 @@
+Analysis & Synthesis Status : Successful - Fri May 29 19:06:04 2026
+Quartus Prime Version : 18.1.0 Build 625 09/12/2018 SJ Lite Edition
+Revision Name : vga_top
+Top-level Entity Name : vga_top
+Family : Cyclone IV E
+Total logic elements : 373
+    Total combinational functions : 351
+    Dedicated logic registers : 90
+Total registers : 90
+Total pins : 51
+Total virtual pins : 0
+Total memory bits : 0
+Embedded Multiplier 9-bit elements : 0
+Total PLLs : 1
